@@ -1,0 +1,15 @@
+{
+  "architectures": [
+    "android-arm64"
+  ],
+  "builder_commit": "2fbec05193cefa608395f1dec133ad77c89d94aa",
+  "built_at": "2026-12-08T10:38:45.015463+00:00",
+  "frida_commit": "c9867320e284f790f0db8a327c2e4035eb790fe4",
+  "frida_core_commit": "0e1a53ba7ab7615e6c8cc0cf1ee4fc45ab7d0722",
+  "frida_version": "17.16.4",
+  "name": "myserver",
+  "ndk_version": "r29",
+  "port": 27142,
+  "strict_wx": true,
+  "workflow_url": null
+}
